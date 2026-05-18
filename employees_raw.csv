@@ -1,0 +1,51 @@
+EmployeeID,EmployeeName,Region,Role,Salary,HireDate
+E001,Gathoni Mensah,Mombasa,Cashier,28000,2020-11-14
+E002,Ngozi Musyoka,Nakuru,Store Manager,KES 75000,2020-03-17
+E003,Adaeze Waweru,Nairobi ,Cashier,28000,2020-01-30
+E004,Tendai Maina,Nakurru,Regional Manager,120000,2019-05-22
+E005,Imani Owino,Mombassa,Regional Manager,120000,2020-11-15
+E006,Seun Owino,Nairoby,Store Manager,75000,31/05/2021
+E007,Kofi Osei,Nairoobi,Regional Manager,120000,2019-03-08
+E008,Kofi Rotich,Nairobi,Store Manager,75000,2020-07-05
+E009,Gathoni Muthoni,Nakuru,Field Agent,35000,2021-04-24
+E010,Folake Njeru,KSM,Regional Manager,120000,2020-06-09
+E011,Auma Kiptoo,NKR,Cashier,28000,2021-05-07
+E012,Yetunde Muthoni,Mumbasa,Store Manager,75000,2020-03-14
+E013,Emeka Mensah,Mumbasa,Cashier,28000,23/01/2019
+E014,Adaeze Kilonzo,msa,Cashier,28000,2020-09-28
+E015,Zuri Njoroge,kisumu,Store Manager,75000,2021-01-07
+E016,Fatuma Njoroge,Nakurru,Regional Manager,120000,2022-10-10
+E017,Kipchoge Kariuki,ksm,Regional Manager,120000,2022-11-13
+E018,Kamau Mutisya,Nakuuru,Cashier,28000,2022-08-30
+E019,Tunde Githinji,NAIROBI,Cashier,28000,2022-06-26
+E020,Achieng Diallo,nbi,Sales Rep,45000,2021-04-16
+E021,Fatuma Diallo,Kisumu,Regional Manager,120000,2022-03-29
+E022,Imani Onyango,MOMBASA,Regional Manager,120000,2019-01-11
+E023,Seun Sang,Nairoby,Sales Rep,45000,2020-11-26
+E024,Nia Kimani,nbi,Cashier,,2019-07-01
+E025,Zuri Okello,Nairobi ,Field Agent,35000,2021-04-01
+E026,Emeka Githinji,Mombasaa,Field Agent,35000,2019-06-26
+E027,Lavender Mensah,kisumu,Store Manager,75000,2019-03-24
+E028,Chebet Mbugua,MSA,Field Agent,35000,2019-09-17
+E029,Kipchoge Musyoka,ksm,Sales Rep,KES 45000,26/09/2020
+E030,Wanjiru Osei,Nairoobi,Regional Manager,120000,2019-06-05
+E031,Simiyu Rotich,NBI,Field Agent,35000,2020-09-03
+E032,Adaeze Ochieng,Nakuru,Sales Rep,45000,2021-04-18
+E033,Zawadi Githinji,Nairobi,Sales Rep,45000,2021-01-06
+E034,Simiyu Mensah,KSM,Regional Manager,120000,19/01/2022
+E035,Wanjiru Macharia,ksm,Cashier,28000,2020-10-06
+E036,Achieng Mutisya,Kissumu,Regional Manager,120000,22/09/2019
+E037,Kwame Onyango,MSA,Store Manager,75000,2022-12-06
+E038,Keziah Ochieng,Mombassa,Sales Rep,45000,2019-04-27
+E039,Auma Mbugua,nbi,Cashier,28000,2019-11-05
+E040,Ngozi Macharia,NKR,Sales Rep,45000,2020-02-01
+E041,Tendai Muthoni,NAKURU,Cashier,28000,2020-06-22
+E042,Amara Ndungu,Mombasa,Field Agent,35000,2021-03-17
+E043,Amara Banda,MOMBASA,Cashier,28000,2020-02-25
+E044,Odhiambo Langat,Kisimu,Sales Rep,45000,2020-02-11
+E045,Wambua Kilonzo,kisumu,Sales Rep,45000,2020-05-25
+E046,Mutua Nkosi,MOMBASA,Regional Manager,120000,2021-07-01
+E047,Zuri Mbugua,nkr,Field Agent,35000,23/09/2022
+E048,Achieng Okello,ksm,Sales Rep,45000,2019-04-05
+E049,Chidinma Ochieng,MOMBASA,Store Manager,75000,02/05/2021
+E050,Blessing Wangari,nakuru,Cashier,28000,2021-05-08

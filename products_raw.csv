@@ -1,0 +1,50 @@
+ProductID,ProductName,Category,CostPrice,SellingPrice,Supplier,ReorderLevel,ShelfLifeDays
+P001,Maize Flour 2kg,Grains,85,120,Unilever Kenya,16,30
+P002,Rice 5kg,grain & staples,320,,Pwani Oil,33,730
+P003,Wheat Flour 1kg,GRAIN & STAPLES,60,KES 90,Procter & Gamble,72,90
+P004,Sorghum 1kg,Grains & Staples,55,80,Local Supplier,25,730
+P005,Millet 1kg,grain & staples,KES 65,95,Unga Group,19,180
+P006,Ugali Flour 2kg,Grains,90,125,Local Supplier,96,180
+P007,Barley 1kg,Grain and Staples,KES 70,100,Procter & Gamble,14,60
+P008,Fresh Milk 1L,Dairy,55,75,Unilever Kenya,90,730
+P009,Yoghurt 500ml,Dairy & Eggs,80,115,Local Supplier,83,60
+P010,Eggs Tray 30pcs,DAIRY & EGGS,380,520,Bidco Africa,75,90
+P011,Butter 250g,Dairy,220,310,Pwani Oil,87,60
+P012,Cheese 200g,DAIRY & EGGS,280,390,Unilever Kenya,95,90
+P013,UHT Milk 500ml,DAIRY & EGGS,65,90,Procter & Gamble,41,180
+P014,Cooking Oil 1L,Cooking Esentials,180,250,Bidco Africa,40,180
+P015,Salt 1kg,cooking essentials,40,65,Local Supplier,24,30
+P016,Sugar 2kg,cooking essentials,210.00 KES,290,Bidco Africa,74,365
+P017,Tomato Paste 400g,COOKING ESSENTIALS,95,140,Unilever Kenya,64,730
+P018,Royco Cube 100g,Cooking,75,110,Pwani Oil,94,90
+P019,Vinegar 500ml,cooking essentials,85,125,Local Supplier,21,90
+P020,Baking Soda 200g,COOKING ESSENTIALS,55,80,Bidco Africa,56,90
+P021,Black Tea 500g,Beverages,290,400,Brookside Dairy,52,30
+P022,Coffee Powder 200g,beverages,-350,490,Brookside Dairy,97,60
+P023,Juice 1L,Drinks,120,170,Bidco Africa,14,180
+P024,Soda 500ml,Drinks,55,80,Bidco Africa,43,365
+P025,Drinking Water 1L,Drinks,30,50,Procter & Gamble,25,30
+P026,Energy Drink 250ml,Beverages,95.00 KES,140,Unilever Kenya,77,90
+P027,Cocoa Powder 200g,BEVERAGES,210,300,Bidco Africa,22,730
+P028,Bar Soap 175g,Personal care,65,KES 95,Local Supplier,66,30
+P029,Toothpaste 100ml,Personal,,170,Unilever Kenya,37,30
+P030,Shampoo 200ml,Personel Care,180,260,Procter & Gamble,40,180
+P031,Lotion 400ml,Personal,220,320,Bidco Africa,52,60
+P032,Sanitary Pads 8pcs,personal care,-95,140,Procter & Gamble,42,30
+P033,Razor Pack 5s,Personal Care,110,165,Unga Group,20,365
+P034,Deodorant 150ml,Personal care,-190,280,Unga Group,97,180
+P035,Dishwashing Liquid 500ml,household,110,160,Unga Group,34,30
+P036,Bleach 1L,House Hold,90,135,Unilever Kenya,73,90
+P037,Broom,Houselhold,280,420,Pwani Oil,56,60
+P038,Dustpan,HouseHold,150,230,Brookside Dairy,42,60
+P039,Tissue Rolls 6pack,House Hold,175,250,Unilever Kenya,13,90
+P040,Mop Head,Household,320,480,Procter & Gamble,80,90
+P041,Garbage Bags 10s,HouseHold,120,180,Brookside Dairy,76,365
+P042,Baby Diapers 10s,Baby & Kids,350,520,Unga Group,41,730
+P043,Baby Wipes 80s,baby & kids,180,270,Pwani Oil,85,365
+P044,Baby Powder 200g,baby & kids,160,240,Unilever Kenya,23,90
+P045,Kids Cereal 500g,baby & kids,290,420,Bidco Africa,45,365
+P046,Baby Oil 100ml,Baby & Kids,140,210,Pwani Oil,20,30
+P001,Maize Flour 2kg,Grain & Staples,85,120,Unga Group,50,365
+P015,Cooking Oil 1L,Cooking Essentials,180,250,Bidco Africa,40,730
+P022,Black Tea 500g,Beverages,290,400,Unilever Kenya,30,365

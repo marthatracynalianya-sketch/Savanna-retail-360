@@ -1,0 +1,314 @@
+CustomerID,CustomerName,Region,Town,Segment,Phone,Email,CreditLimit,RegistrationDate
+C0001,Achieng Rotich,Mombasa,Bamburi,Retial,0724406524,achieng.rotich61@yahoo.com,50000,2020-08-31
+C0002,Kwame Mugo,NKR,Bahati,retale,0751223006,kwame.mugo12ATgmail.com,10000,2021-06-30
+C0003,Simiyu,nbi,Eastleigh,whole sale,0752991021,simiyu.mbugua12@gmail.com,20000,27-Apr-2022
+C0004,Emeka Onyango,Kissumu,Obunga,Wholesale,0761887541,emeka.onyango75@yahoo.com,50000,2020-09-10
+C0005,Zuri Nkosi,NKR,Kivumbini,Wholesale,0755897082,zuri.nkosi56@gmail.com,50000,2022-07-15
+C0006,Seun Maina,Nairobi,Ngong Road,wholesale,N/A,seun.maina97@gmail.com,0,2020-03-04
+C0007,Tendai Ndungu,Nairoobi,Ngong Road,small business,0723996756,tendai.ndungu18@gmail.com,5000,01/03/2022
+C0008,Blessing Kiptoo,Nakurru,Shabab,SME,0744727325,blessing.kiptoo14@gmail.com,20000,29/10/2020
+C0009,Zuri Mensah,Mombasaa,Nyali,Whole Sale,,zuri.mensah66@gmail.com,0,2022-03-08
+C0010,Adhiambo Mugo,NKR,Bahati,corp.,0721999685,adhiambo.mugo68@gmail.com,5000,2022-03-05
+C0011,Oluwaseun Langat,Nakuru,Lanet,corporate,N/A,oluwaseun.langat91@yahoo.com,0,2020-10-07
+C0012,Tunde Nkosi,Nairoby,Karen,Wholesale,0744932929,tunde.nkosi21@yahoo.com,10000,2020-03-02
+C0013,Kipchoge Ndungu,NAIROBI,Ngong Road,Wholesale,0729619593,kipchoge.ndungu52@yahoo.com,50000,2022-05-20
+C0014,Achieng Macharia,MSA,Nyali,WHOLESALE,0715677394,achieng.macharia94@gmail.com,100000,2020-03-14
+C0015,Keziah Njoroge,Mumbasa,Kisauni,small business,0765693077,keziah.njoroge50@yahoo.com,50000,2022-03-13
+C0016,Mutua Korir,Nakuuru,Shabab,Retial,0774470481,mutua.korir83@gmail.com,10000,2022-03-26
+C0017,Njeri Maina,Nakuuru,Kivumbini,retale,+254722603160,njeri.maina76@yahoo.com,10000,2020-10-23
+C0018,Folake Kilonzo,Nakuuru,Kivumbini,WHOLESALE,0766943868,folake.kilonzo70@gmail.com,20000,2022-07-26
+C0019,Jabari Maina,ksm,Kolwa,SME,0766813704,jabari.maina73@gmail.com,0,2021-02-01
+C0020,Auma Sang,MOMBASA,Likoni,wholesale,0799250753,auma.sang22@gmail.com,50000,2020-10-28
+C0021,Mutua Kilonzo,Nairobi ,Kilimani,SME,0775763803,mutua.kilonzo56@gmail.com,100000,15-Oct-2021
+C0022,Tendai Mensah,NAIROBI,Ngong Road,corporate,0769391369,tendai.mensah52@gmail.com,5000,2021-06-05
+C0023,Emeka Owino,Kisumu,Mamboleo,Corparate,0716878012,emeka.owino70@gmail.com,50000,2020-07-12
+C0024,Keziah Musyoka,NAKURU,Shabab,Sme,0769200808,keziah.musyoka48@gmail.com,100000,2021-05-23
+C0025,Keziah Bett,Kisumu,Obunga,retail,0713146236,keziah.bett4@yahoo.com,50000,2020-09-12
+C0026,Nyambura Njoroge,Nakurru,Bahati,retail,0752346967,nyambura.njoroge98@yahoo.com,100000,2020-12-07
+C0027,  Kwame Mensah  ,nairobi,Karen,Whole Sale,0712483219,kwame.mensah63@gmail.com,20000,2021-06-04
+C0028,Gathoni Diallo,MSA,Likoni,Corparate,0733210031,gathoni.diallo98@gmail.com,50000,2022-07-26
+C0029,Achieng Osei,MOMBASA,Changamwe,corp.,0766333695,achieng.osei53@gmail.com,10000,2020-06-26
+C0030,Zuri Mensah,nakuru,Milimani,Small Business,0760235784,zuri.mensah16@yahoo.com,0,2022-05-04
+C0031,  Kamau Langat  ,NAIROBI,Westlands,Retial,0724637549,kamau.langat75@gmail.com,10000,2021-03-06
+C0032,TENDAI KORIR,MOMBASA,Likoni,Small Business,0758845285,tendai.korir51@yahoo.com,5000,02-Aug-2020
+C0033,Tunde,msa,Changamwe,RETAIL,0767831485,tunde.sang18@yahoo.com,50000,2020-03-05
+C0034,Seun Githinji,Mombassa,Shanzu,Sme,0712529236,,10000,2021-01-03
+C0035,Kofi,Nairoby,Kasarani,CORPORATE,+254722560965,kofi.githinji98@gmail.com,20000,2020-11-20
+C0036,Jabari Maina,KSM,Milimani,Corporate,0735755519,jabari.maina3@gmail.com,20000,2020-05-04
+C0037,Ngozi Kiptoo,Kissumu,Manyatta,RETAIL,0792682731,,5000,2020-01-14
+C0038,FOLAKE MAINA,NBI,Westlands,whole sale,0778866073,folake.maina30@gmail.com,10000,2022-07-17
+C0039,  Adhiambo Githinji  ,Nairoby,Thika Road,sme,0765299655,adhiambo.githinji2@gmail.com,0,2022-08-25
+C0040,Gathoni Okello,ksm,Obunga,retale,0780487471,gathoni.okello46@yahoo.com,0,
+C0041,Emeka Waweru,NKR,Pipeline,RETAIL,0799322391,emeka.waweru76@gmail.com,5000,2020-05-12
+C0042,Fatuma Odinga,Nakuuru,Kivumbini,WHOLESALE,0716990042,fatuma.odinga85@yahoo.com,100000,16-May-2021
+C0043,Adaeze Njeru,Kisumu,Milimani,Whole Sale,0722874894,adaeze.njeru73@yahoo.com,20000,2022-08-22
+C0044,Folake Njoroge,Mombasaa,Nyali,WholeSale,0771469966,folake.njoroge76@gmail.com,10000,2021-03-06
+C0045,Baraka Abiodun,Nairobi ,Kilimani,CORPORATE,0710127382,baraka.abiodun41@gmail.com,0,2021-07-10
+C0046,Imani Githinji,NBI,Karen,retale,0733239555,imani.githinji71@gmail.com,100000,
+C0047,Otieno Nkosi,NAKURU,Lanet,WholeSale,0757486022,otieno.nkosi23@gmail.com,50000,2021-08-04
+C0048,Fatuma Korir,NAIROBI,Ruiru,Corp,0794158463,,0,2020-02-16
+C0049,Otieno Chege,nairobi,Ngong Road,corporate,+254718369931,otieno.chege62@yahoo.com,50000,2022-04-05
+C0050,Keziah Banda,Nakuuru,Lanet,retale,0752666317,keziah.banda36@gmail.com,50000,2021-03-24
+C0051,Emeka Okello,NAKURU,Shabab,Small Business,0749838448,emeka.okello83@gmail.com,20000,2020-11-26
+C0052,  Jabari Waweru  ,Kisumu,Kondele,Sme,0786358872,jabari.waweru55@gmail.com,50000,2021-09-24
+C0053,Wanjiru Ndungu,NAKURU,Bahati,SME,0731749876,,5000,2021-04-08
+C0054,Tunde Njeru,ksm,Kolwa,Corparate,0755346157,tunde.njeru64@yahoo.com,0,2020-02-26
+C0055,Nyambura Diallo,MSA,Nyali,Retail,0745577466,nyambura.diallo21@gmail.com,50000,2020-03-22
+C0056,Chebet Sang,nkr,Shabab,Retal,0751863885,chebet.sang42@yahoo.com,20000,2021-08-29
+C0057,Njeri Kamande,Kissumu,Manyatta,Whole Sale,0751208172,njeri.kamande31@gmail.com,0,2020-07-31
+C0058,Chidinma Kariuki,Nakurru,Lanet,SME,0722396448,chidinma.kariuki59@gmail.com,5000,21-Oct-2020
+C0059,Auma Langat,NAKURU,Shabab,Retail,0762839059,auma.langat20@gmail.com,10000,08/09/2021
+C0060,ZURI OKELLO,NAKURU,Milimani,retail,0727179309,zuri.okello90@gmail.com,0,2021-10-23
+C0061,Yetunde Mensah,Mombassa,Shanzu,retail,0722519408,yetunde.mensah42@yahoo.com,100000,2021-06-15
+C0062,Emeka Nkosi,Kisumu,Manyatta,Retal,0760931812,emeka.nkosi84@yahoo.com,100000,2022-07-02
+C0063,Gathoni Kariuki,Nairobi ,Kasarani,Wholesale,0766110147,gathoni.kariuki34@gmail.com,10000,2021-02-17
+C0064,Blessing Mensah,Nairoobi,Westlands,S.M.E,0769888586,blessing.mensah4@gmail.com,0,17-May-2022
+C0065,Jabari Chege,NBI,Eastleigh,corp.,00743494476,jabari.chege59@gmail.com,100000,2020-02-03
+C0066,Mutua Kimani,mombasa,Nyali,Wholesale,0737782935,mutua.kimani4@gmail.com,50000,2022-09-01
+C0067,Tendai Muthoni,Nairobi,Thika Road,RETAIL,0794838276,tendai.muthoni35@yahoo.com,10000,2022-05-15
+C0068,Gathoni Osei,NBI,Thika Road,Retial,0743481852,gathoni.osei79@gmail.com,0,2021-01-15
+C0069,Adaeze Musyoka,Nairobi ,Karen,Corporate,0767724504,,50000,2020-01-04
+C0070,Amara Kariuki,NBI,Kasarani,corporate,+254757894974,amara.kariuki34@yahoo.com,10000,17-Jan-2021
+C0071,Jabari Bett,KSM,Kondele,corp.,0761686570,jabari.bett16@gmail.com,50000,2020-11-08
+C0072,Emeka Njeru,Nairoobi,Karen,wholesale,0782685106,emeka.njeru9@yahoo.com,100000,02/10/2020
+C0073,Imani Musyoka,Mombasa,Tudor,Small Business,0768191760,imani.musyoka67@gmail.com,0,2020-10-03
+C0074,Amara Bett,kisumu,Nyalenda,S.M.E,0717262980,amara.bett89@yahoo.com,10000,16/05/2020
+C0075,Wanjiru Owino,Mumbasa,Changamwe,WholeSale,0758802005,wanjiru.owino43@yahoo.com,100000,2020-12-14
+C0076,Tunde Kilonzo,MSA,Kisauni,Retial,0777134312,,10000,2022-08-10
+C0077,Kamau Owino,Nairoobi,Ngong Road,whole sale,0733516465,,20000,2020-09-25
+C0078,Adaeze Kimani,MOMBASA,Tudor,Small Business,0796441858,adaeze.kimani11@gmail.com,50000,2020-07-02
+C0079,Seun Onyango,nakuru,Kivumbini,small business,,,0,23/11/2021
+C0080,  Wanjiru Musyoka  ,Nakurru,Milimani,Corporate,0777885030,wanjiru.musyoka72@yahoo.com,0,2020-03-25
+C0081,Wanjiru Githinji,KSM,Nyalenda,Retial,0730856563,wanjiru.githinji97@gmail.com,10000,2020-09-09
+C0082,Kofi Onyango,NBI,Eastleigh,retale,0714693301,N/A,20000,27-Aug-2022
+C0083,Chidinma Kariuki,Mumbasa,Nyali,retail,0762170383,chidinma.kariuki94@gmail.com,50000,2021-12-23
+C0084,Blessing Ndungu,msa,Nyali,Corporate,0757258677,blessing.ndungu62@yahoo.com,100000,2021-09-05
+C0085,Kipchoge Kariuki,Mombasaa,Changamwe,WholeSale,00750959075,kipchoge.kariuki32@gmail.com,0,2021-11-16
+C0086,Lavender Kariuki,Nairoby,Kilimani,SME,0775565651,N/A,20000,2022-08-05
+C0087,Tunde Waweru,Nairoobi,Karen,retail,00798137589,tunde.waweru65@gmail.com,20000,18-Aug-2021
+C0088,Mutua Mensah,Nairoobi,Westlands,SME,0796998015,mutua.mensah91@yahoo.com,50000,2020-12-17
+C0089,Blessing Mugo,Mombasa,Likoni,WHOLESALE,0748319115,blessing.mugo15@gmail.com,50000,2020-02-23
+C0090,Keziah Kilonzo,Kisimu,Nyalenda,small business,N/A,N/A,100000,2022-04-04
+C0091,Achieng Sang,Nakurru,Section 58,S.M.E,0748385994,achieng.sang25ATyahoo.com,10000,2021-08-31
+C0092,Tunde Njeru,Nairoobi,Westlands,retail,0755329443,tunde.njeru87@yahoo.com,0,2021-07-22
+C0093,Nyambura Odinga,nbi,Kasarani,Retal,0739692607,nyambura.odinga85@yahoo.com,5000,21/09/2020
+C0094,Imani Korir,nbi,Eastleigh,Corparate,0717230829,imani.korir92@gmail.com,100000,2021-04-29
+C0095,Njeri Mugo,KSM,Mamboleo,Whole Sale,0747905429,njeri.mugo36@yahoo.com,20000,
+C0096,Ngozi Diallo,nairobi,Ngong Road,corp.,0754272481,ngozi.diallo83@gmail.com,50000,27/11/2021
+C0097,Zawadi Okello,Nairobi ,Eastleigh,RETAIL,0745798644,zawadi.okello58@yahoo.com,50000,2022-02-09
+C0098,Chidinma Ndungu,Nakuuru,Milimani,Corparate,0725311474,chidinma.ndungu3@yahoo.com,20000,2021-03-02
+C0099,Gathoni Odinga,kisumu,Nyalenda,corporate,0763693375,gathoni.odinga58@gmail.com,20000,2021-03-10
+C0100,Zuri Rotich,MOMBASA,Kisauni,CORPORATE,0744107536,zuri.rotich27@gmail.com,10000,29/08/2021
+C0101,Tendai Ndungu,Kisimu,Milimani,Whole Sale,0759707845,tendai.ndungu61@gmail.com,0,2020-02-05
+C0102,Imani Mensah,NKR,Shabab,sme,0743567109,imani.mensah31@gmail.com,0,2022-06-06
+C0103,Kamau,NKR,Bahati,CORPORATE,0742915133,kamau.bett75@gmail.com,0,2022-09-02
+C0104,Blessing Diallo,NKR,Milimani,Retail,0730690451,blessing.diallo83@yahoo.com,100000,2021-07-18
+C0105,Jabari Muthoni,MSA,Likoni,Small Business,0759479495,N/A,100000,2021-02-22
+C0106,Nyambura Kimani,NAKURU,Section 58,WholeSale,0761369608,nyambura.kimani42@gmail.com,20000,2021-03-01
+C0107,Kamau Mugo,NBI,Thika Road,Sme,,kamau.mugo59@yahoo.com,10000,2020-10-14
+C0108,Imani Wangari,MOMBASA,Kisauni,Corp,0770851632,imani.wangari6@yahoo.com,20000,2021-01-23
+C0109,Tunde Onyango,Kissumu,Nyalenda,Corp,0771544428,tunde.onyango26@gmail.com,10000,2020-09-26
+C0110,Simiyu Owino,Nairobi ,Thika Road,Small Business,0743109292,simiyu.owino80@gmail.com,5000,13-Oct-2021
+C0111,Fatuma Kilonzo,ksm,Kondele,whole sale,+254713561381,fatuma.kilonzo54@gmail.com,5000,2022-07-22
+C0112,Folake Ochieng,Nairobi,Kasarani,Retial,0779180568,folake.ochieng21@gmail.com,0,2020-07-01
+C0113,Adaeze Odinga,MOMBASA,Kisauni,Corp,0727603368,adaeze.odinga32@yahoo.com,50000,2020-11-25
+C0114,Tendai Wangari,nkr,Lanet,corp.,0760856492,tendai.wangari6@gmail.com,10000,2021-09-20
+C0115,WAMBUA KORIR,KSM,Manyatta,S.M.E,0765260487,wambua.korir76@yahoo.com,10000,2021-01-07
+C0116,Achieng Kilonzo,Mombasa,Tudor,Retail,0718138172,achieng.kilonzo22@yahoo.com,100000,2021-02-08
+C0117,Tunde Githinji,nairobi,Kilimani,retale,0788322841,tunde.githinji65@yahoo.com,20000,2021-03-19
+C0118,Odhiambo Banda,kisumu,Kolwa,Sme,0787938630,odhiambo.banda32@yahoo.com,0,2021-02-07
+C0119,Kipchoge Okello,mombasa,Kisauni,sme,N/A,kipchoge.okello93@gmail.com,5000,2021-05-20
+C0120,Wanjiru Wangari,NBI,Eastleigh,wholesale,0732121460,wanjiru.wangari30@gmail.com,10000,2020-04-22
+C0121,Auma Nkosi,msa,Nyali,WholeSale,0732803158,auma.nkosi52@yahoo.com,10000,04/04/2022
+C0122,Imani  Mensah,Mumbasa,Bamburi,Retail,0714596677,imani.mensah69@yahoo.com,50000,2022-01-20
+C0123,Njeri Muthoni,nairobi,Kasarani,Whole Sale,0779699917,njeri.muthoni37@gmail.com,0,2022-06-03
+C0124,Chebet,Nairoby,Karen,whole sale,0781371909,chebet.onyango63@yahoo.com,100000,2022-06-14
+C0125,Fatuma Mbugua,Nairobi ,Kasarani,small business,0794680039,fatuma.mbugua15@gmail.com,20000,2021-09-14
+C0126,Kwame Diallo,Nairobi,Ruiru,WHOLESALE,0710845325,kwame.diallo47@gmail.com,100000,30/12/2021
+C0127,Gathoni Bett,Mumbasa,Changamwe,Small Business,0799937716,gathoni.bett83@yahoo.com,100000,2020-11-10
+C0128,Seun Waweru,Nairoby,Karen,Retal,0741763545,seun.waweru95@gmail.com,5000,2020-11-30
+C0129,Wanjiru Mbugua,KISUMU,Milimani,Retial,0734945221,wanjiru.mbugua69@yahoo.com,0,2021-07-09
+C0130,Kofi Musyoka,msa,Kisauni,Corparate,0795241728,kofi.musyoka75@gmail.com,100000,2020-06-29
+C0131,Amara Diallo,NKR,Milimani,Retial,0776730009,amara.diallo85@gmail.com,20000,2022-02-22
+C0132,Amara Mugo,nkr,Shabab,Retial,0780855433,amara.mugo70@yahoo.com,20000,08-Jun-2022
+C0133,Zawadi Abiodun,NAKURU,Lanet,wholesale,0714329964,zawadi.abiodun48@gmail.com,50000,2021-04-24
+C0134,Baraka Muthoni,Nakurru,Section 58,corporate,,baraka.muthoni82@gmail.com,0,20/10/2020
+C0135,Karanja Rotich,nakuru,Lanet,corp.,0749762046,karanja.rotich69@yahoo.com,100000,2020-08-19
+C0136,Ngozi Maina,Mombassa,Bamburi,wholesale,0733711442,ngozi.maina89@gmail.com,5000,
+C0137,Mwangi Mugo,KSM,Obunga,corporate,0763827119,mwangi.mugo48@gmail.com,20000,2020-07-27
+C0138,Keziah Sang,MOMBASA,Likoni,retale,0791206915,keziah.sang54@gmail.com,10000,2021-12-31
+C0139,Adaeze Okello,NBI,Ngong Road,WholeSale,0718745857,adaeze.okello51@gmail.com,10000,2022-06-20
+C0140,Ngozi Kariuki,Nairoobi,Eastleigh,Retal,0723659583,ngozi.kariuki63@gmail.com,20000,2021-03-07
+C0141,Mwangi Onyango,nairobi,Karen,Whole Sale,0715753215,mwangi.onyango58@gmail.com,20000,2022-03-31
+C0142,Adhiambo Muthoni,Nakurru,Lanet,WholeSale,0748835724,adhiambo.muthoni24@gmail.com,0,
+C0143,Kwame Kamande,KISUMU,Nyalenda,RETAIL,0762321303,kwame.kamande21@gmail.com,10000,2020-11-26
+C0144,Lavender Diallo,KISUMU,Manyatta,RETAIL,0789817018,lavender.diallo18@gmail.com,10000,2022-07-30
+C0145,Chebet Rotich,kisumu,Manyatta,small business,0745101473,chebet.rotich7ATyahoo.com,0,11-Jul-2021
+C0146,Kwame Langat,NKR,Lanet,Whole Sale,+254791603669,kwame.langat41@gmail.com,50000,2020-11-06
+C0147,Nia Rotich,Nairoby,Kasarani,Retial,0731347453,nia.rotich64@yahoo.com,50000,
+C0148,Wanjiru Kariuki,NKR,Kivumbini,WholeSale,0772296816,wanjiru.kariuki15@yahoo.com,20000,2021-05-03
+C0149,Blessing Diallo,Nakuru,Lanet,SME,0720152541,blessing.diallo61@gmail.com,10000,2020-01-04
+C0150,Wambua Wangari,Mombasa,Shanzu,Retial,0740983552,wambua.wangari10@yahoo.com,0,2020-11-11
+C0151,Folake Odinga,Nairobi ,Ruiru,corp.,0742523331,folake.odinga8@gmail.com,5000,18-Sep-2022
+C0152,Yetunde Ndungu,nbi,Ngong Road,Corporate,+254755833474,yetunde.ndungu45@gmail.com,100000,2021-11-06
+C0153,Kamau Langat,Nakuuru,Section 58,RETAIL,0768802874,kamau.langat5@gmail.com,100000,2020-04-06
+C0154,Zawadi Korir,kisumu,Nyalenda,Corparate,+254744951888,zawadi.korir27@yahoo.com,100000,2022-07-02
+C0155,Gathoni Ochieng,Kisumu,Manyatta,Retal,0759870680,gathoni.ochieng63@yahoo.com,10000,2022-02-19
+C0156,Tendai Mensah,KSM,Manyatta,Retal,0768319504,tendai.mensah92@gmail.com,0,2020-10-02
+C0157,Jabari Waweru,Nairoby,Karen,CORPORATE,00765218477,jabari.waweru77@gmail.com,0,2020-08-22
+C0158,Blessing Maina,ksm,Milimani,Retial,00773337518,blessing.maina64@yahoo.com,0,2021-04-30
+C0159,Karanja Ndungu,kisumu,Mamboleo,S.M.E,0770703820,karanja.ndungu51@gmail.com,5000,2020-07-13
+C0160,Blessing Kimani,Kisimu,Mamboleo,sme,0796340884,blessing.kimani82@yahoo.com,5000,2022-04-24
+C0161,Kofi Ndungu,KISUMU,Manyatta,retail,0757672447,kofi.ndungu78@gmail.com,50000,2020-02-02
+C0162,Karanja Kilonzo,Mombasa,Bamburi,Retal,0799673654,karanja.kilonzo7@gmail.com,10000,2021-03-14
+C0163,Kamau Odinga,NBI,Ngong Road,Corp,0730696603,kamau.odinga93@yahoo.com,50000,2022-08-02
+C0164,Simiyu Njeru,MSA,Likoni,Corporate,00789883995,simiyu.njeru35@gmail.com,10000,2021-11-17
+C0165,Adaeze,Mombassa,Tudor,S.M.E,0719867006,adaeze.njeru89@yahoo.com,5000,22/05/2020
+C0166,Tunde Maina,nairobi,Karen,WHOLESALE,0713606660,tunde.maina52@yahoo.com,20000,2021-03-04
+C0167,Tendai Muthoni,KSM,Milimani,small business,00766407505,tendai.muthoni1@yahoo.com,10000,2022-08-24
+C0168,ACHIENG LANGAT,MOMBASA,Kisauni,small business,0747259379,achieng.langat37@gmail.com,50000,2022-05-25
+C0169,GATHONI MBUGUA,Kisimu,Kondele,sme,0779148917,gathoni.mbugua84@gmail.com,5000,2021-03-12
+C0170,Chidinma Githinji,Nakurru,Milimani,Whole Sale,0760710450,chidinma.githinji37@gmail.com,10000,2020-11-19
+C0171,Tunde Njeru,NBI,Karen,WHOLESALE,+254731554489,tunde.njeru71@gmail.com,100000,2021-06-17
+C0172,Emeka Banda,Mombassa,Changamwe,Corporate,0733833985,emeka.banda49@yahoo.com,10000,2021-04-14
+C0173,Karanja Korir,Nairoby,Kilimani,small business,0740307463,karanja.korir61@gmail.com,5000,2022-09-23
+C0174,Chidinma Osei,KISUMU,Manyatta,Wholesale,0796161362,chidinma.osei8@yahoo.com,10000,2022-01-09
+C0175,Kofi Maina,Kisimu,Milimani,Retal,0748991235,,50000,2021-12-29
+C0176,Odhiambo Kimani,nairobi,Eastleigh,RETAIL,0724892103,odhiambo.kimani66@gmail.com,50000,2021-10-11
+C0177,Baraka Muthoni,Kissumu,Kondele,SME,+254716416975,baraka.muthoni28@gmail.com,100000,2021-11-24
+C0178,Njeri Mugo,Kissumu,Milimani,Retial,0795615867,njeri.mugo62@yahoo.com,20000,2021-04-26
+C0179,Imani Githinji,Mombasa,Shanzu,Corp,0760101462,imani.githinji88@yahoo.com,10000,2021-10-10
+C0180,Karanja Ochieng,Mombasa,Changamwe,Retail,00789220490,karanja.ochieng26@gmail.com,0,2020-11-26
+C0181,Mutua Chege,nairobi,Westlands,Retail,0737699192,mutua.chege11@yahoo.com,5000,31-Mar-2020
+C0182,Otieno Okello,Nairoby,Thika Road,Retail,0717524040,otieno.okello65@yahoo.com,100000,2022-07-22
+C0183,Kwame Kiptoo,Mumbasa,Changamwe,CORPORATE,0777187960,kwame.kiptoo84@gmail.com,20000,2022-01-11
+C0184,Yetunde Sang,nairobi,Ngong Road,retale,0738172027,yetunde.sang54@gmail.com,50000,2022-09-16
+C0185,Tunde Musyoka,Kisumu,Obunga,WholeSale,0741508373,tunde.musyoka87@gmail.com,100000,2020-06-07
+C0186,Adaeze Kilonzo,ksm,Nyalenda,small business,N/A,adaeze.kilonzo2@yahoo.com,0,2022-01-10
+C0187,Zuri Onyango,KSM,Nyalenda,Retal,0743821821,zuri.onyango57@yahoo.com,20000,2022-04-23
+C0188,Kamau Kamande,NAIROBI,Karen,S.M.E,0740547215,kamau.kamande9@gmail.com,0,2020-10-09
+C0189,Njeri Maina,Kisimu,Nyalenda,S.M.E,0713729419,njeri.maina68@yahoo.com,20000,
+C0190,Odhiambo Mbugua,NBI,Kasarani,Corparate,0755378724,odhiambo.mbugua17@gmail.com,100000,2022-06-10
+C0191,Zawadi Wangari,KSM,Obunga,retale,0781334945,zawadi.wangari30@gmail.com,10000,2020-06-11
+C0192,Zuri Langat,kisumu,Kolwa,Corporate,0793538178,zuri.langat87ATgmail.com,100000,
+C0193,Imani Njeru,mombasa,Likoni,SME,0778377361,imani.njeru55@gmail.com,0,2021-04-21
+C0194,Jabari,KSM,Milimani,retail,0783312884,jabari.osei61@yahoo.com,50000,2020-12-23
+C0195,Tunde Sang,ksm,Kondele,Retal,0755766746,,100000,2021-01-27
+C0196,Tunde Osei,NKR,Milimani,Corp,0758627079,N/A,5000,03/09/2020
+C0197,Lavender Diallo,Nairobi,Eastleigh,Small Business,0757361423,lavender.diallo71@yahoo.com,5000,23-Sep-2021
+C0198,ADAEZE DIALLO,ksm,Kolwa,Retal,0728972816,adaeze.diallo70@gmail.com,50000,2020-03-08
+C0199,Keziah Kilonzo,Mumbasa,Changamwe,wholesale,0722350433,keziah.kilonzo66@gmail.com,10000,2021-05-29
+C0200,Kipchoge Rotich,kisumu,Milimani,Retail,0716856221,kipchoge.rotich48@yahoo.com,20000,2022-08-07
+C0201,Adaeze Kilonzo,msa,Tudor,Retail,0710289834,adaeze.kilonzo95@yahoo.com,50000,17/04/2022
+C0202,Gathoni Nkosi,nairobi,Karen,sme,0794978157,gathoni.nkosi36@gmail.com,5000,2021-11-17
+C0203,Seun  Osei,nkr,Kivumbini,corp.,0725788998,seun.osei83@yahoo.com,10000,2021-09-10
+C0204,Kipchoge Kilonzo,msa,Changamwe,retail,0787227706,kipchoge.kilonzo25@gmail.com,50000,2020-07-25
+C0205,  Achieng Bett  ,MOMBASA,Likoni,WholeSale,0734916721,achieng.bett19@yahoo.com,20000,2020-07-29
+C0206,Oluwaseun Githinji,Kisimu,Mamboleo,CORPORATE,+254738526824,oluwaseun.githinji83@gmail.com,20000,2021-03-31
+C0207,Nia Owino,Nakuru,Shabab,corp.,0711789807,nia.owino34@gmail.com,10000,05/05/2022
+C0208,Jabari Kimani,mombasa,Changamwe,Whole Sale,0725420757,jabari.kimani51@yahoo.com,50000,2021-01-15
+C0209,Chebet Githinji,Nairobi,Ruiru,WHOLESALE,0760989746,chebet.githinji29@gmail.com,0,2020-05-22
+C0210,ODHIAMBO OCHIENG,mombasa,Shanzu,Small Business,0732818190,odhiambo.ochieng44@gmail.com,100000,19-Feb-2021
+C0211,Zawadi Korir,MOMBASA,Kisauni,whole sale,0715947253,zawadi.korir37@yahoo.com,5000,2021-08-13
+C0212,Imani Kiptoo,kisumu,Kolwa,retale,0772326746,imani.kiptoo62@gmail.com,50000,2022-03-30
+C0213,Baraka Muthoni,nkr,Shabab,Retail,0714960431,baraka.muthoni84@gmail.com,10000,2021-06-17
+C0214,Seun Abiodun,Nakuru,Kivumbini,corp.,0763900823,seun.abiodun17@yahoo.com,0,2021-06-16
+C0215,Chebet Onyango,mombasa,Likoni,Wholesale,0760389622,chebet.onyango65@yahoo.com,100000,2020-05-09
+C0216,Folake Mutisya,Kissumu,Nyalenda,retail,0789539409,,100000,2021-05-22
+C0217,Nia Langat,nkr,Kivumbini,SME,0769909893,nia.langat3ATyahoo.com,0,2021-03-16
+C0218,Baraka Onyango,Nakurru,Shabab,wholesale,0752934009,baraka.onyango96@yahoo.com,0,05/02/2020
+C0219,Folake Mbugua,kisumu,Kondele,Whole Sale,0736726286,folake.mbugua63@yahoo.com,10000,2020-01-22
+C0220,Kamau Ndungu,ksm,Milimani,sme,0714813426,kamau.ndungu76@gmail.com,10000,2022-05-21
+C0221,Fatuma Abiodun,Mombassa,Changamwe,sme,0776637881,,10000,2020-10-01
+C0222,Adaeze Okello,Nairoby,Thika Road,Retal,0727516625,adaeze.okello26@gmail.com,10000,2022-05-06
+C0223,Folake Macharia,nkr,Section 58,corporate,+254750817620,folake.macharia12@gmail.com,0,2022-07-25
+C0224,BLESSING MUTHONI,Kisimu,Kolwa,sme,0747284869,blessing.muthoni82@yahoo.com,100000,2022-01-10
+C0225,Mwangi Rotich,Nakuuru,Shabab,RETAIL,00744505837,mwangi.rotich98@gmail.com,10000,2022-09-05
+C0226,Nia Maina,KISUMU,Mamboleo,retail,0791552248,nia.maina28@gmail.com,50000,2022-01-24
+C0227,Nia Kiptoo,Kisimu,Milimani,WholeSale,0793388669,nia.kiptoo74@yahoo.com,0,2021-02-18
+C0228,Wanjiru Bett,Nairoby,Westlands,Corp,0766889235,wanjiru.bett61@gmail.com,0,2020-08-18
+C0229,Gathoni Odinga,Nairoobi,Westlands,sme,0767337172,gathoni.odinga26@gmail.com,0,2022-03-27
+C0230,SIMIYU NKOSI,kisumu,Manyatta,Corp,0776170229,simiyu.nkosi11@yahoo.com,10000,2020-07-06
+C0231,Kamau  Kiptoo,MOMBASA,Likoni,Corp,0717577431,kamau.kiptoo28@yahoo.com,50000,01/06/2020
+C0232,Karanja Sang,Nakuuru,Section 58,Sme,0753470185,karanja.sang25@gmail.com,5000,2020-08-30
+C0233,Nia Mugo,MSA,Kisauni,Wholesale,0783958292,nia.mugo39@yahoo.com,100000,2021-04-17
+C0234,Kwame Waweru,MSA,Bamburi,small business,0741760379,kwame.waweru4@yahoo.com,5000,2020-11-11
+C0235,Yetunde Sang,Nairobi ,Ngong Road,CORPORATE,0740452077,yetunde.sang1@yahoo.com,5000,2022-03-07
+C0236,Keziah Langat,nakuru,Kivumbini,CORPORATE,+254769252531,keziah.langat68@yahoo.com,10000,2020-02-11
+C0237,Kamau,nairobi,Kilimani,Corp,0782811992,kamau.mbugua80@yahoo.com,0,2022-09-24
+C0238,Kofi Sang,msa,Changamwe,CORPORATE,N/A,kofi.sang24@gmail.com,10000,2021-05-27
+C0239,Njeri Mbugua,mombasa,Kisauni,Corparate,0740852291,njeri.mbugua69@gmail.com,5000,2021-07-10
+C0240,ODHIAMBO OWINO,Mombasaa,Changamwe,retale,+254723309030,odhiambo.owino71@gmail.com,20000,2021-03-02
+C0241,Nia Bett,NAKURU,Pipeline,S.M.E,0715509614,nia.bett84@gmail.com,20000,2022-04-19
+C0242,Kwame Sang,MOMBASA,Changamwe,wholesale,0758743403,kwame.sang65@gmail.com,100000,2020-04-05
+C0243,Njeri Chege,kisumu,Kolwa,CORPORATE,0799174820,njeri.chege14@yahoo.com,10000,2021-01-24
+C0244,Tunde Musyoka,Mombasaa,Likoni,SME,0712716006,tunde.musyoka40@gmail.com,20000,01/09/2021
+C0245,Kamau Abiodun,NBI,Karen,corp.,0790291323,kamau.abiodun32@gmail.com,0,2021-10-28
+C0246,Adhiambo Mensah,NAIROBI,Westlands,CORPORATE,0761369127,adhiambo.mensah32@gmail.com,50000,2022-05-19
+C0247,Nia Maina,Mombasa,Kisauni,S.M.E,0736363702,nia.maina45@gmail.com,100000,2022-01-18
+C0248,Amara Banda,Nakuuru,Pipeline,WHOLESALE,0744653064,amara.banda78@yahoo.com,0,2020-09-05
+C0249,Lavender Sang,Mumbasa,Shanzu,Retal,0730102881,lavender.sang18@gmail.com,20000,2022-01-22
+C0250,Adaeze Ochieng,Mombasaa,Kisauni,sme,0755540916,adaeze.ochieng95@yahoo.com,0,2020-06-16
+C0251,  Blessing Githinji  ,NBI,Eastleigh,WHOLESALE,0779953134,blessing.githinji20@gmail.com,50000,2021-06-17
+C0252,Folake Njeru,NKR,Shabab,corporate,0795100492,folake.njeru80@gmail.com,5000,2020-02-21
+C0253,Oluwaseun Kariuki,Kissumu,Milimani,Retial,0783702281,oluwaseun.kariuki53@yahoo.com,100000,2022-08-15
+C0254,Wambua Njoroge,KSM,Obunga,Corparate,0740684241,wambua.njoroge3@yahoo.com,20000,2021-07-18
+C0255,Baraka Diallo,Nakuuru,Shabab,retale,0715288353,baraka.diallo3@gmail.com,50000,2021-02-14
+C0256,Amara Kariuki,NAIROBI,Thika Road,retale,00724703076,amara.kariuki20@yahoo.com,100000,2020-08-01
+C0257,Zawadi Diallo,Kisumu,Milimani,retail,0775214488,zawadi.diallo19@gmail.com,0,13-Apr-2021
+C0258,Seun Onyango,Nakurru,Kivumbini,sme,0799769207,seun.onyango28@gmail.com,5000,2021-09-11
+C0259,Keziah Maina,Nakuuru,Bahati,Retial,0731172115,N/A,5000,31/07/2021
+C0260,Auma Mbugua,NAIROBI,Kasarani,whole sale,0724684200,auma.mbugua1@gmail.com,10000,2021-02-05
+C0261,Auma Nkosi,Nairobi,Ngong Road,wholesale,0713368543,auma.nkosi95@gmail.com,5000,2022-05-16
+C0262,Mutua Banda,NAKURU,Pipeline,Whole Sale,0731701694,,50000,2021-02-20
+C0263,Kwame,Nakurru,Bahati,corp.,0729653662,kwame.odinga83@yahoo.com,50000,2020-08-01
+C0264,Chidinma Bett,Kisumu,Obunga,wholesale,0737887995,chidinma.bett10@yahoo.com,50000,2021-04-25
+C0265,KEZIAH KILONZO,Mombasaa,Bamburi,WholeSale,0794855959,keziah.kilonzo45@yahoo.com,0,2021-11-14
+C0266,Njeri Githinji,nbi,Ruiru,whole sale,0717652262,N/A,5000,
+C0267,Folake Kamande,NAKURU,Kivumbini,WHOLESALE,0754803808,folake.kamande9@gmail.com,20000,2022-02-22
+C0268,Folake Njoroge,Nakurru,Lanet,SME,0743184949,folake.njoroge75@yahoo.com,100000,2021-02-26
+C0269,Chidinma Owino,NAIROBI,Ruiru,WholeSale,0727426844,chidinma.owino83@gmail.com,100000,2021-01-17
+C0270,Imani Ndungu,nakuru,Kivumbini,RETAIL,0782222585,imani.ndungu62@yahoo.com,10000,2020-08-10
+C0271,Seun Ndungu,nairobi,Eastleigh,small business,0725848737,seun.ndungu97@gmail.com,10000,2020-10-21
+C0272,Seun Waweru,Kisumu,Nyalenda,Retail,0794632011,seun.waweru1@gmail.com,5000,2022-08-27
+C0273,Chidinma Sang,Nakurru,Kivumbini,WHOLESALE,0735874268,chidinma.sang31@yahoo.com,0,2022-05-13
+C0274,Lavender Mbugua,MOMBASA,Nyali,Retail,0794586659,lavender.mbugua49@yahoo.com,10000,2021-06-19
+C0275,Otieno Langat,Kissumu,Milimani,WHOLESALE,0714658946,otieno.langat75@yahoo.com,20000,02/04/2021
+C0276,Nia Abiodun,MSA,Likoni,Retail,0738142484,nia.abiodun61@yahoo.com,0,2020-02-10
+C0277,Kwame Wangari,Nairoby,Karen,RETAIL,0754837086,kwame.wangari92@gmail.com,100000,2022-08-08
+C0278,Tendai Njeru,MSA,Changamwe,corp.,0756234433,tendai.njeru75@yahoo.com,100000,2022-06-03
+C0279,Njeri Macharia,Nakurru,Lanet,Whole Sale,0710476491,njeri.macharia6@yahoo.com,50000,2021-10-25
+C0280,Kwame Macharia,NAIROBI,Westlands,wholesale,0712151747,kwame.macharia14@gmail.com,10000,15-Sep-2021
+C0281,Tunde Chege,Mombasaa,Changamwe,small business,0739923384,tunde.chege76@gmail.com,0,2021-05-30
+C0282,Fatuma Owino,nbi,Ruiru,corporate,0789529014,fatuma.owino43@gmail.com,10000,2020-02-10
+C0283,Folake Ndungu,nkr,Milimani,Retal,0736262854,folake.ndungu15@gmail.com,50000,2020-11-11
+C0284,Emeka Kimani,Kissumu,Obunga,Retail,0718516056,emeka.kimani66@gmail.com,10000,2022-02-20
+C0285,Zuri Langat,Mumbasa,Changamwe,Whole Sale,0757773440,zuri.langat55@yahoo.com,100000,2022-06-26
+C0286,Tendai Nkosi,nairobi,Thika Road,Retal,0790739444,,0,2021-02-13
+C0287,  Adaeze Diallo  ,NAIROBI,Eastleigh,small business,0752605389,N/A,10000,2020-11-17
+C0288,Tunde Mutisya,KSM,Kondele,SME,0741495465,tunde.mutisya48@gmail.com,10000,2020-03-30
+C0289,Nyambura Owino,ksm,Mamboleo,Retal,0721747107,nyambura.owino17@gmail.com,10000,26/05/2022
+C0290,Keziah Muthoni,Nakuru,Milimani,Retail,0729441830,keziah.muthoni80@yahoo.com,10000,2021-01-20
+C0291,Otieno Njoroge,NAIROBI,Ngong Road,Wholesale,0741887219,otieno.njoroge3@gmail.com,0,2022-08-23
+C0292,Nia Odinga,Kisimu,Kolwa,WHOLESALE,0767424096,nia.odinga94@gmail.com,0,26/03/2022
+C0293,Auma Njeru,Mumbasa,Bamburi,Retal,0766133035,auma.njeru13@yahoo.com,10000,22/02/2022
+C0294,Kamau Macharia,Kisimu,Kondele,sme,0731109539,kamau.macharia97@gmail.com,5000,2021-05-16
+C0295,Baraka Macharia,nkr,Kivumbini,Corp,0760484641,baraka.macharia23@yahoo.com,100000,22/01/2022
+C0296,Ngozi Sang,MOMBASA,Changamwe,S.M.E,0714839672,ngozi.sang33@gmail.com,50000,2020-01-09
+C0297,Amara Owino,nakuru,Shabab,Wholesale,00773736779,amara.owino27@yahoo.com,20000,08-Sep-2020
+C0298,Adaeze Nkosi,ksm,Kondele,Retail,0755261224,adaeze.nkosi61@yahoo.com,20000,
+C0299,Emeka Kimani,NBI,Kilimani,corp.,0799930032,emeka.kimani55@gmail.com,50000,16/02/2020
+C0300,Kamau Kiptoo,Nairoby,Kasarani,Wholesale,0799171210,kamau.kiptoo87@gmail.com,20000,2021-04-19
+C0125,Fatuma Mbugua,Nairobi ,Kasarani,small business,0794680039,fatuma.mbugua15@gmail.com,20000,2021-09-14
+C0225,Mwangi Rotich,Nakuuru,Shabab,RETAIL,00744505837,mwangi.rotich98@gmail.com,10000,2022-09-05
+C0170,Chidinma Githinji,Nakurru,Milimani,Whole Sale,0760710450,chidinma.githinji37@gmail.com,10000,2020-11-19
+C0180,Karanja Ochieng,Mombasa,Changamwe,Retail,00789220490,karanja.ochieng26@gmail.com,0,2020-11-26
+C0101,Tendai Ndungu,Kisimu,Milimani,Whole Sale,0759707845,tendai.ndungu61@gmail.com,0,2020-02-05
+C0032,TENDAI KORIR,MOMBASA,Likoni,Small Business,0758845285,tendai.korir51@yahoo.com,5000,02-Aug-2020
+C0188,Kamau Kamande,NAIROBI,Karen,S.M.E,0740547215,kamau.kamande9@gmail.com,0,2020-10-09
+C0005,Zuri Nkosi,NKR,Kivumbini,Wholesale,0755897082,zuri.nkosi56@gmail.com,50000,2022-07-15
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
